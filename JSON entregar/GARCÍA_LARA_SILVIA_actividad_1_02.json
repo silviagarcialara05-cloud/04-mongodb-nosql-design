@@ -1,0 +1,362 @@
+[
+    {
+        "alojamiento_tipo": "HOTEL",
+        "categoria": 3,
+        "denominacion": "GRAN LEGAZPI",
+        "direccion": {
+            "via_tipo": "PASEO",
+            "direccion_completa": "de la Chopera-71",
+            "cdpostal": "28045",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-127"
+    },
+    {
+        "alojamiento_tipo": "PENSION",
+        "categoria": 2,
+        "denominacion": "ISABEL",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de la Salud-13-3ª",
+            "cdpostal": "28013",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-132"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "BESAYA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de San Bernardo-13-8ª",
+            "cdpostal": "28015",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-139"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 3,
+        "denominacion": "ASTORIA II",
+        "direccion": {
+            "via_tipo": "CRA",
+            "direccion_completa": "de San Jerónimo-32-4º-D",
+            "cdpostal": "28014",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-142"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 3,
+        "denominacion": "ALHAMBRA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de Espoz y Mina-6-2-2",
+            "cdpostal": "28012",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-143"
+    },
+    {
+        "alojamiento_tipo": "CASA HUESPEDES",
+        "categoria": null,
+        "denominacion": "WOOHOO ROOMS UNIQUE MADRID",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de Concepción Arenal-6-3-D",
+            "cdpostal": "28004",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-146"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "CONDESTABLE",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de la Puebla-15-2ª",
+            "cdpostal": "28004",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-147"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "HISPANO",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de Hortaleza-38-2",
+            "cdpostal": "28004",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-158"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "DELFINA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "Gran Vía-12-4º",
+            "cdpostal": "28013",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-167"
+    },
+    {
+        "alojamiento_tipo": "PENSION",
+        "categoria": 1,
+        "denominacion": "CONCHITA II",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de Campomanes-10-4-EXT_IZ",
+            "cdpostal": "28013",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-173"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "GALAICO",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "Gran Vía-15-5º-D",
+            "cdpostal": "28013",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-175"
+    },
+    {
+        "alojamiento_tipo": "PENSION",
+        "categoria": 2,
+        "denominacion": "SPLENDID",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "Gran Vía-15-5º-A",
+            "cdpostal": "28013",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-179"
+    },
+    {
+        "alojamiento_tipo": "PENSION",
+        "categoria": 1,
+        "denominacion": "EUREKA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de la Montera-7-3",
+            "cdpostal": "28013",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-181"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "RIESCO",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "del Correo-2-3º 4º",
+            "cdpostal": "28012",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-189"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "LAMALONGA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "Gran Vía-56-2ª",
+            "cdpostal": "28013",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-193"
+    },
+    {
+        "alojamiento_tipo": "PENSION",
+        "categoria": 3,
+        "denominacion": "RINCON DE GRAN VIA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "Gran Vía-67-8ª",
+            "cdpostal": "28013",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-199"
+    },
+    {
+        "alojamiento_tipo": "HOTEL",
+        "categoria": 3,
+        "denominacion": "SANCHO",
+        "direccion": {
+            "via_tipo": "PASEO",
+            "direccion_completa": "de las Delicias-56",
+            "cdpostal": "28045",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-205"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "MARLASCA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de la Cruz-14-2ª-3ª",
+            "cdpostal": "28012",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-210"
+    },
+    {
+        "alojamiento_tipo": "PENSION",
+        "categoria": 1,
+        "denominacion": "FENIX",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de Concepción Arenal-6-1",
+            "cdpostal": "28004",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-213"
+    },
+    {
+        "alojamiento_tipo": "CASA HUESPEDES",
+        "categoria": null,
+        "denominacion": "ALSINDA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de Carretas-31-3º",
+            "cdpostal": "28012",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-215"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "SAN MARTIN",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de Concepción Arenal-4-4º-Dcha.",
+            "cdpostal": "28004",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-217"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "AMERICA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de Hortaleza-19-4º-5º",
+            "cdpostal": "28004",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-218"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "GRAN VIA 44",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "Gran Vía-44-8º-Dcha.",
+            "cdpostal": "28013",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-221"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "MARIA LUISA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de Hortaleza-19-2ª",
+            "cdpostal": "28004",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-224"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "VAZQUEZ DE MELLA",
+        "direccion": {
+            "via_tipo": "PLAZA",
+            "direccion_completa": "de Pedro Zerolo-1-3ª",
+            "cdpostal": "28004",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-226"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 3,
+        "denominacion": "LISBOA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "de Ventura de la Vega-17-ENTERO",
+            "cdpostal": "28014",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-230"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 1,
+        "denominacion": "MIAMI",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "Gran Vía-44-8º-Izda.",
+            "cdpostal": "28013",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-232"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "ANDORRA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "Gran Vía-33-7ª",
+            "cdpostal": "28013",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-236"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "LAURIA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "Gran Vía-50-4ª",
+            "cdpostal": "28013",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-237"
+    },
+    {
+        "alojamiento_tipo": "HOSTAL",
+        "categoria": 2,
+        "denominacion": "SOTILEZA",
+        "direccion": {
+            "via_tipo": "CALLE",
+            "direccion_completa": "del Arenal-15-3º",
+            "cdpostal": "28013",
+            "localidad": "Madrid"
+        },
+        "signatura": "HM-239"
+    }
+]

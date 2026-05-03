@@ -1,0 +1,1052 @@
+[
+  {
+    "flightNumber": "HTY134",
+    "plane": "AWH",
+    "departure": {
+      "date": "2018-04-13T10:00:00",
+      "airport_name": "ALGECIRAS / HELIPUERTO",
+      "airport_code": "AEI",
+      "terminal": null,
+      "status": "despegado",
+      "status_time": "10:03",
+      "weather": {
+        "min": 9,
+        "max": 16,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T10:00:00",
+      "airport_name": "CEUTA",
+      "airport_code": "JCU",
+      "terminal": null,
+      "status": "aterrizado",
+      "status_time": "10:12",
+      "weather": {
+        "min": 11,
+        "max": 17,
+        "description": "Lluvia"
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:45"
+  },
+  {
+    "flightNumber": "HTY110",
+    "plane": "AWH",
+    "departure": {
+      "date": "2018-04-13T14:15:00",
+      "airport_name": "CEUTA",
+      "airport_code": "JCU",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "14:15",
+      "weather": {
+        "min": 11,
+        "max": 17,
+        "description": "Lluvia"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T14:15:00",
+      "airport_name": "ALGECIRAS / HELIPUERTO",
+      "airport_code": "AEI",
+      "terminal": null,
+      "status": "otro",
+      "status_time": "14:35",
+      "weather": {
+        "min": 9,
+        "max": 16,
+        "description": "Chubascos dispersos"
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:47"
+  },
+  {
+    "flightNumber": "HTY112",
+    "plane": "AWH",
+    "departure": {
+      "date": "2018-04-13T15:05:00",
+      "airport_name": "ALGECIRAS / HELIPUERTO",
+      "airport_code": "AEI",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "15:10",
+      "weather": {
+        "min": 9,
+        "max": 16,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T15:05:00",
+      "airport_name": "CEUTA",
+      "airport_code": "JCU",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "15:15",
+      "weather": {
+        "min": 11,
+        "max": 17,
+        "description": "Lluvia"
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:48"
+  },
+  {
+    "flightNumber": "HTY114",
+    "plane": "AWH",
+    "departure": {
+      "date": "2018-04-13T15:35:00",
+      "airport_name": "ALGECIRAS / HELIPUERTO",
+      "airport_code": "AEI",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "15:40",
+      "weather": {
+        "min": 9,
+        "max": 16,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T15:35:00",
+      "airport_name": "CEUTA",
+      "airport_code": "JCU",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "15:45",
+      "weather": {
+        "min": 11,
+        "max": 17,
+        "description": "Lluvia"
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:50"
+  },
+  {
+    "flightNumber": "HTY138",
+    "plane": "AWH",
+    "departure": {
+      "date": "2018-04-13T18:45:00",
+      "airport_name": "ALGECIRAS / HELIPUERTO",
+      "airport_code": "AEI",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "18:50",
+      "weather": {
+        "min": 9,
+        "max": 16,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T18:45:00",
+      "airport_name": "CEUTA",
+      "airport_code": "JCU",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "18:55",
+      "weather": {
+        "min": 11,
+        "max": 17,
+        "description": "Lluvia"
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:51"
+  },
+  {
+    "flightNumber": "HTY133",
+    "plane": "AWH",
+    "departure": {
+      "date": "2018-04-13T09:45:00",
+      "airport_name": "CEUTA",
+      "airport_code": "JCU",
+      "terminal": null,
+      "status": "despegado",
+      "status_time": "09:48",
+      "weather": {
+        "min": 11,
+        "max": 17,
+        "description": "Lluvia"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T09:45:00",
+      "airport_name": "ALGECIRAS / HELIPUERTO",
+      "airport_code": "AEI",
+      "terminal": null,
+      "status": "aterrizado",
+      "status_time": "09:57",
+      "weather": {
+        "min": 9,
+        "max": 16,
+        "description": "Chubascos dispersos"
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:53"
+  },
+  {
+    "flightNumber": "HTY109",
+    "plane": "AWH",
+    "departure": {
+      "date": "2018-04-13T14:15:00",
+      "airport_name": "CEUTA",
+      "airport_code": "JCU",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "14:15",
+      "weather": {
+        "min": 11,
+        "max": 17,
+        "description": "Lluvia"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T14:15:00",
+      "airport_name": "ALGECIRAS / HELIPUERTO",
+      "airport_code": "AEI",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "14:25",
+      "weather": {
+        "min": 9,
+        "max": 16,
+        "description": "Chubascos dispersos"
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:54"
+  },
+  {
+    "flightNumber": "HTY111",
+    "plane": "AWH",
+    "departure": {
+      "date": "2018-04-13T14:50:00",
+      "airport_name": "CEUTA",
+      "airport_code": "JCU",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "14:50",
+      "weather": {
+        "min": 11,
+        "max": 17,
+        "description": "Lluvia"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T14:50:00",
+      "airport_name": "ALGECIRAS / HELIPUERTO",
+      "airport_code": "AEI",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "15:00",
+      "weather": {
+        "min": 9,
+        "max": 16,
+        "description": "Chubascos dispersos"
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:55"
+  },
+  {
+    "flightNumber": "HTY113",
+    "plane": "AWH",
+    "departure": {
+      "date": "2018-04-13T15:20:00",
+      "airport_name": "CEUTA",
+      "airport_code": "JCU",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "15:25",
+      "weather": {
+        "min": 11,
+        "max": 17,
+        "description": "Lluvia"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T15:20:00",
+      "airport_name": "ALGECIRAS / HELIPUERTO",
+      "airport_code": "AEI",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "15:30",
+      "weather": {
+        "min": 9,
+        "max": 16,
+        "description": "Chubascos dispersos"
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:56"
+  },
+  {
+    "flightNumber": "HTY137",
+    "plane": "AWH",
+    "departure": {
+      "date": "2018-04-13T18:30:00",
+      "airport_name": "CEUTA",
+      "airport_code": "JCU",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "18:30",
+      "weather": {
+        "min": 11,
+        "max": 17,
+        "description": "Lluvia"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T18:30:00",
+      "airport_name": "ALGECIRAS / HELIPUERTO",
+      "airport_code": "AEI",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "18:40",
+      "weather": {
+        "min": 9,
+        "max": 16,
+        "description": "Chubascos dispersos"
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:57"
+  },
+  {
+    "flightNumber": "IBE0519",
+    "plane": "AIRBUS A319",
+    "departure": {
+      "date": "2018-04-13T09:25:00",
+      "airport_name": "A CORUÑA",
+      "airport_code": "LCG",
+      "terminal": null,
+      "status": "despegado",
+      "status_time": "09:36",
+      "weather": {
+        "min": 10,
+        "max": 15,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": 3.0
+    },
+    "arrival": {
+      "date": "2018-04-13T09:25:00",
+      "airport_name": "MADRID-BARAJAS ADOLFO SUÁREZ",
+      "airport_code": "MAD",
+      "terminal": "4",
+      "status": "previsto",
+      "status_time": "11:04",
+      "weather": {
+        "min": 6,
+        "max": 14,
+        "description": "Chubascos dispersos"
+      },
+      "room": "10",
+      "belt": "16"
+    },
+    "timestamp": "2018-04-13T10:33:50"
+  },
+  {
+    "flightNumber": "TAP1085",
+    "plane": "ATR-42/72",
+    "departure": {
+      "date": "2018-04-13T11:00:00",
+      "airport_name": "A CORUÑA",
+      "airport_code": "LCG",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "11:00",
+      "weather": {
+        "min": 10,
+        "max": 15,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": 1.0
+    },
+    "arrival": {
+      "date": "2018-04-13T11:00:00",
+      "airport_name": "LISBOA",
+      "airport_code": "LIS",
+      "terminal": null,
+      "status": "otro",
+      "status_time": null,
+      "weather": {
+        "min": null,
+        "max": null,
+        "description": null
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:51"
+  },
+  {
+    "flightNumber": "AEA7234",
+    "plane": "EMBRAER ERJ-195",
+    "departure": {
+      "date": "2018-04-13T12:15:00",
+      "airport_name": "A CORUÑA",
+      "airport_code": "LCG",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "12:15",
+      "weather": {
+        "min": 10,
+        "max": 15,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": 3.0
+    },
+    "arrival": {
+      "date": "2018-04-13T12:15:00",
+      "airport_name": "MADRID-BARAJAS ADOLFO SUÁREZ",
+      "airport_code": "MAD",
+      "terminal": "2",
+      "status": "previsto",
+      "status_time": "13:22",
+      "weather": {
+        "min": 6,
+        "max": 14,
+        "description": "Chubascos dispersos"
+      },
+      "room": "06",
+      "belt": "17"
+    },
+    "timestamp": "2018-04-13T10:33:52"
+  },
+  {
+    "flightNumber": "IBE0513",
+    "plane": "AIRBUS A320",
+    "departure": {
+      "date": "2018-04-13T13:35:00",
+      "airport_name": "A CORUÑA",
+      "airport_code": "LCG",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "13:35",
+      "weather": {
+        "min": 10,
+        "max": 15,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": 3.0
+    },
+    "arrival": {
+      "date": "2018-04-13T13:35:00",
+      "airport_name": "MADRID-BARAJAS ADOLFO SUÁREZ",
+      "airport_code": "MAD",
+      "terminal": "4",
+      "status": "previsto",
+      "status_time": "15:00",
+      "weather": {
+        "min": 6,
+        "max": 14,
+        "description": "Chubascos dispersos"
+      },
+      "room": "10",
+      "belt": "11"
+    },
+    "timestamp": "2018-04-13T10:33:53"
+  },
+  {
+    "flightNumber": "VLG1274",
+    "plane": "32A",
+    "departure": {
+      "date": "2018-04-13T14:05:00",
+      "airport_name": "A CORUÑA",
+      "airport_code": "LCG",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "14:05",
+      "weather": {
+        "min": 10,
+        "max": 15,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": 4.0
+    },
+    "arrival": {
+      "date": "2018-04-13T14:05:00",
+      "airport_name": "VALENCIA",
+      "airport_code": "VLC",
+      "terminal": "1",
+      "status": "previsto",
+      "status_time": "15:30",
+      "weather": {
+        "min": 11,
+        "max": 21,
+        "description": "Nubosidad variable"
+      },
+      "room": "3",
+      "belt": "8"
+    },
+    "timestamp": "2018-04-13T10:33:54"
+  },
+  {
+    "flightNumber": "VLG1298",
+    "plane": "AIRBUS A320",
+    "departure": {
+      "date": "2018-04-13T15:05:00",
+      "airport_name": "A CORUÑA",
+      "airport_code": "LCG",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "15:05",
+      "weather": {
+        "min": 10,
+        "max": 15,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": 3.0
+    },
+    "arrival": {
+      "date": "2018-04-13T15:05:00",
+      "airport_name": "SEVILLA",
+      "airport_code": "SVQ",
+      "terminal": "1",
+      "status": "previsto",
+      "status_time": "16:30",
+      "weather": {
+        "min": 8,
+        "max": 17,
+        "description": "Lluvia"
+      },
+      "room": "B",
+      "belt": "3"
+    },
+    "timestamp": "2018-04-13T10:33:55"
+  },
+  {
+    "flightNumber": "AEA7236",
+    "plane": "EMBRAER ERJ-195",
+    "departure": {
+      "date": "2018-04-13T16:15:00",
+      "airport_name": "A CORUÑA",
+      "airport_code": "LCG",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "16:15",
+      "weather": {
+        "min": 10,
+        "max": 15,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": 3.0
+    },
+    "arrival": {
+      "date": "2018-04-13T16:15:00",
+      "airport_name": "MADRID-BARAJAS ADOLFO SUÁREZ",
+      "airport_code": "MAD",
+      "terminal": "2",
+      "status": "previsto",
+      "status_time": "17:25",
+      "weather": {
+        "min": 6,
+        "max": 14,
+        "description": "Chubascos dispersos"
+      },
+      "room": "06",
+      "belt": "18"
+    },
+    "timestamp": "2018-04-13T10:33:56"
+  },
+  {
+    "flightNumber": "IBE0523",
+    "plane": "AIRBUS A320",
+    "departure": {
+      "date": "2018-04-13T17:40:00",
+      "airport_name": "A CORUÑA",
+      "airport_code": "LCG",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "17:40",
+      "weather": {
+        "min": 10,
+        "max": 15,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": 3.0
+    },
+    "arrival": {
+      "date": "2018-04-13T17:40:00",
+      "airport_name": "MADRID-BARAJAS ADOLFO SUÁREZ",
+      "airport_code": "MAD",
+      "terminal": "4",
+      "status": "previsto",
+      "status_time": "18:55",
+      "weather": {
+        "min": 6,
+        "max": 14,
+        "description": "Chubascos dispersos"
+      },
+      "room": "10",
+      "belt": "11"
+    },
+    "timestamp": "2018-04-13T10:33:57"
+  },
+  {
+    "flightNumber": "VLG1295",
+    "plane": "AIRBUS A320",
+    "departure": {
+      "date": "2018-04-13T17:50:00",
+      "airport_name": "A CORUÑA",
+      "airport_code": "LCG",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "17:50",
+      "weather": {
+        "min": 10,
+        "max": 15,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": 1.0
+    },
+    "arrival": {
+      "date": "2018-04-13T17:50:00",
+      "airport_name": "BARCELONA-EL PRAT",
+      "airport_code": "BCN",
+      "terminal": "T1",
+      "status": "previsto",
+      "status_time": "19:25",
+      "weather": {
+        "min": 12,
+        "max": 17,
+        "description": "Lluvia moderada"
+      },
+      "room": "T1_G",
+      "belt": "07"
+    },
+    "timestamp": "2018-04-13T10:33:58"
+  },
+  {
+    "flightNumber": "VLG7104",
+    "plane": "AIRBUS A320",
+    "departure": {
+      "date": "2018-04-13T18:15:00",
+      "airport_name": "A CORUÑA",
+      "airport_code": "LCG",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "18:15",
+      "weather": {
+        "min": 10,
+        "max": 15,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": 4.0
+    },
+    "arrival": {
+      "date": "2018-04-13T18:15:00",
+      "airport_name": "LONDRES / HEATHROW",
+      "airport_code": "LHR",
+      "terminal": null,
+      "status": "otro",
+      "status_time": null,
+      "weather": {
+        "min": null,
+        "max": null,
+        "description": null
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:59"
+  },
+  {
+    "flightNumber": "LZF440",
+    "plane": "ATR 42-300/320",
+    "departure": {
+      "date": "2018-04-13T19:20:00",
+      "airport_name": "BILBAO",
+      "airport_code": "BIO",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "19:20",
+      "weather": {
+        "min": 7,
+        "max": 17,
+        "description": "Lluvia"
+      },
+      "counter": null,
+      "door": 2.0
+    },
+    "arrival": {
+      "date": "2018-04-13T19:20:00",
+      "airport_name": "A CORUÑA",
+      "airport_code": "LCG",
+      "terminal": null,
+      "status": "otro",
+      "status_time": "20:00",
+      "weather": {
+        "min": 10,
+        "max": 15,
+        "description": "Chubascos dispersos"
+      },
+      "room": null,
+      "belt": "6"
+    },
+    "timestamp": "2018-04-13T10:34:01"
+  },
+  {
+    "flightNumber": "AEA7238",
+    "plane": "EMBRAER ERJ-195",
+    "departure": {
+      "date": "2018-04-13T20:45:00",
+      "airport_name": "A CORUÑA",
+      "airport_code": "LCG",
+      "terminal": null,
+      "status": "previsto",
+      "status_time": "20:45",
+      "weather": {
+        "min": 10,
+        "max": 15,
+        "description": "Chubascos dispersos"
+      },
+      "counter": null,
+      "door": 3.0
+    },
+    "arrival": {
+      "date": "2018-04-13T20:45:00",
+      "airport_name": "MADRID-BARAJAS ADOLFO SUÁREZ",
+      "airport_code": "MAD",
+      "terminal": "2",
+      "status": "previsto",
+      "status_time": "21:55",
+      "weather": {
+        "min": 6,
+        "max": 14,
+        "description": "Chubascos dispersos"
+      },
+      "room": "06",
+      "belt": "17"
+    },
+    "timestamp": "2018-04-13T10:34:01"
+  },
+  {
+    "flightNumber": "VLG1303",
+    "plane": "32A",
+    "departure": {
+      "date": "2018-04-13T08:35:00",
+      "airport_name": "ALICANTE-ELCHE",
+      "airport_code": "ALC",
+      "terminal": "N",
+      "status": "despegado",
+      "status_time": "09:04",
+      "weather": {
+        "min": 11,
+        "max": 18,
+        "description": "Nubosidad variable"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T08:35:00",
+      "airport_name": "BARCELONA-EL PRAT",
+      "airport_code": "BCN",
+      "terminal": "T1",
+      "status": "aterrizado",
+      "status_time": "10:03",
+      "weather": {
+        "min": 12,
+        "max": 17,
+        "description": "Lluvia moderada"
+      },
+      "room": "T1_G",
+      "belt": "08"
+    },
+    "timestamp": "2018-04-13T10:33:46"
+  },
+  {
+    "flightNumber": "AEA4025",
+    "plane": "ATR-72",
+    "departure": {
+      "date": "2018-04-13T08:35:00",
+      "airport_name": "ALICANTE-ELCHE",
+      "airport_code": "ALC",
+      "terminal": "N",
+      "status": "despegado",
+      "status_time": "08:33",
+      "weather": {
+        "min": 11,
+        "max": 18,
+        "description": "Nubosidad variable"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T08:35:00",
+      "airport_name": "PALMA DE MALLORCA",
+      "airport_code": "PMI",
+      "terminal": "N",
+      "status": "aterrizado",
+      "status_time": "09:35",
+      "weather": {
+        "min": 12,
+        "max": 17,
+        "description": "Lluvia"
+      },
+      "room": "NT",
+      "belt": "12"
+    },
+    "timestamp": "2018-04-13T10:33:47"
+  },
+  {
+    "flightNumber": "RYR4019",
+    "plane": "BOEING 737-800 WINGLETS",
+    "departure": {
+      "date": "2018-04-13T08:50:00",
+      "airport_name": "ALICANTE-ELCHE",
+      "airport_code": "ALC",
+      "terminal": "N",
+      "status": "despegado",
+      "status_time": "08:49",
+      "weather": {
+        "min": 11,
+        "max": 18,
+        "description": "Nubosidad variable"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T08:50:00",
+      "airport_name": "COPENHAGUE",
+      "airport_code": "CPH",
+      "terminal": null,
+      "status": "otro",
+      "status_time": null,
+      "weather": {
+        "min": null,
+        "max": null,
+        "description": null
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:48"
+  },
+  {
+    "flightNumber": "RYR8287",
+    "plane": "BOEING 737-800 WINGLETS",
+    "departure": {
+      "date": "2018-04-13T09:10:00",
+      "airport_name": "ALICANTE-ELCHE",
+      "airport_code": "ALC",
+      "terminal": "N",
+      "status": "despegado",
+      "status_time": "09:12",
+      "weather": {
+        "min": 11,
+        "max": 18,
+        "description": "Nubosidad variable"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T09:10:00",
+      "airport_name": "BRISTOL",
+      "airport_code": "BRS",
+      "terminal": null,
+      "status": "otro",
+      "status_time": null,
+      "weather": {
+        "min": null,
+        "max": null,
+        "description": null
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:49"
+  },
+  {
+    "flightNumber": "BEL3772",
+    "plane": "AIRBUS A320",
+    "departure": {
+      "date": "2018-04-13T09:15:00",
+      "airport_name": "ALICANTE-ELCHE",
+      "airport_code": "ALC",
+      "terminal": "N",
+      "status": "despegado",
+      "status_time": "09:08",
+      "weather": {
+        "min": 11,
+        "max": 18,
+        "description": "Nubosidad variable"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T09:15:00",
+      "airport_name": "BRUSELAS",
+      "airport_code": "BRU",
+      "terminal": null,
+      "status": "otro",
+      "status_time": null,
+      "weather": {
+        "min": null,
+        "max": null,
+        "description": null
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:49"
+  },
+  {
+    "flightNumber": "JAF5358",
+    "plane": "7M8",
+    "departure": {
+      "date": "2018-04-13T09:20:00",
+      "airport_name": "ALICANTE-ELCHE",
+      "airport_code": "ALC",
+      "terminal": "N",
+      "status": "despegado",
+      "status_time": "09:28",
+      "weather": {
+        "min": 11,
+        "max": 18,
+        "description": "Nubosidad variable"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T09:20:00",
+      "airport_name": "BRUSELAS",
+      "airport_code": "BRU",
+      "terminal": null,
+      "status": "otro",
+      "status_time": null,
+      "weather": {
+        "min": null,
+        "max": null,
+        "description": null
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:50"
+  },
+  {
+    "flightNumber": "EWG9533",
+    "plane": "32A",
+    "departure": {
+      "date": "2018-04-13T09:25:00",
+      "airport_name": "ALICANTE-ELCHE",
+      "airport_code": "ALC",
+      "terminal": "N",
+      "status": "despegado",
+      "status_time": "09:36",
+      "weather": {
+        "min": 11,
+        "max": 18,
+        "description": "Nubosidad variable"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T09:25:00",
+      "airport_name": "DUSSELDORF",
+      "airport_code": "DUS",
+      "terminal": null,
+      "status": "otro",
+      "status_time": null,
+      "weather": {
+        "min": null,
+        "max": null,
+        "description": null
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:51"
+  },
+  {
+    "flightNumber": "IBK5414",
+    "plane": "BOEING 737-800 WINGLETS",
+    "departure": {
+      "date": "2018-04-13T09:30:00",
+      "airport_name": "ALICANTE-ELCHE",
+      "airport_code": "ALC",
+      "terminal": "N",
+      "status": "despegado",
+      "status_time": "09:25",
+      "weather": {
+        "min": 11,
+        "max": 18,
+        "description": "Nubosidad variable"
+      },
+      "counter": null,
+      "door": null
+    },
+    "arrival": {
+      "date": "2018-04-13T09:30:00",
+      "airport_name": "DUSSELDORF",
+      "airport_code": "DUS",
+      "terminal": null,
+      "status": "otro",
+      "status_time": null,
+      "weather": {
+        "min": null,
+        "max": null,
+        "description": null
+      },
+      "room": null,
+      "belt": null
+    },
+    "timestamp": "2018-04-13T10:33:53"
+  }
+]

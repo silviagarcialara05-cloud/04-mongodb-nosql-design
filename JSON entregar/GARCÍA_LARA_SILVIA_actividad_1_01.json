@@ -1,0 +1,272 @@
+[
+  {
+    "CrimeId": 160903280,
+    "OriginalCrimeTypeName": "Assault / Battery",
+    "CallDateTime": "2016-03-30T18:42:00",
+    "Disposition": "REP",
+    "Address": "100 Block Of Chilton Av",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160912272,
+    "OriginalCrimeTypeName": "Homeless Complaint",
+    "CallDateTime": "2016-03-31T15:31:00",
+    "Disposition": "GOA",
+    "Address": "2300 Block Of Market St",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160912590,
+    "OriginalCrimeTypeName": "Susp Info",
+    "CallDateTime": "2016-03-31T16:49:00",
+    "Disposition": "GOA",
+    "Address": "2300 Block Of Market St",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160912801,
+    "OriginalCrimeTypeName": "Report",
+    "CallDateTime": "2016-03-31T17:38:00",
+    "Disposition": "GOA",
+    "Address": "500 Block Of 7th St",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160912811,
+    "OriginalCrimeTypeName": "594",
+    "CallDateTime": "2016-03-31T17:42:00",
+    "Disposition": "REP",
+    "Address": "Beale St/bryant St",
+    "City": "San Francisco",
+    "AddressType": "Intersection"
+  },
+  {
+    "CrimeId": 160913003,
+    "OriginalCrimeTypeName": "Ref'd",
+    "CallDateTime": "2016-03-31T18:29:00",
+    "Disposition": "GOA",
+    "Address": "16th St/pond St",
+    "City": "San Francisco",
+    "AddressType": "Intersection"
+  },
+  {
+    "CrimeId": 160913050,
+    "OriginalCrimeTypeName": "Homeless Complaint",
+    "CallDateTime": "2016-03-31T18:43:00",
+    "Disposition": "ADV",
+    "Address": "Berwick Pl/harrison St",
+    "City": "San Francisco",
+    "AddressType": "Intersection"
+  },
+  {
+    "CrimeId": 160913056,
+    "OriginalCrimeTypeName": "Homeless Complaint",
+    "CallDateTime": "2016-03-31T18:47:00",
+    "Disposition": "HAN",
+    "Address": "Florida St/mariposa St",
+    "City": "San Francisco",
+    "AddressType": "Intersection"
+  },
+  {
+    "CrimeId": 160913078,
+    "OriginalCrimeTypeName": "Agg Assault / Adw Dv",
+    "CallDateTime": "2016-03-31T18:52:00",
+    "Disposition": "ND",
+    "Address": "100 Block Of Genebern Wy",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913103,
+    "OriginalCrimeTypeName": "Encampment",
+    "CallDateTime": "2016-03-31T18:57:00",
+    "Disposition": "ADV",
+    "Address": "2700 Block Of Folsom St",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913118,
+    "OriginalCrimeTypeName": "Burglary",
+    "CallDateTime": "2016-03-31T18:59:00",
+    "Disposition": "REP",
+    "Address": "400 Block Of Mission St",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913148,
+    "OriginalCrimeTypeName": "Suspicious Person",
+    "CallDateTime": "2016-03-31T19:08:00",
+    "Disposition": "GOA",
+    "Address": "700 Block Of Eddy St",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913167,
+    "OriginalCrimeTypeName": "Ip",
+    "CallDateTime": "2016-03-31T19:13:00",
+    "Disposition": "HAN",
+    "Address": "1700 Block Of Harrison St",
+    "City": "San Francisco",
+    "AddressType": "Common Location"
+  },
+  {
+    "CrimeId": 160913193,
+    "OriginalCrimeTypeName": "Homeless Complaint",
+    "CallDateTime": "2016-03-31T19:18:00",
+    "Disposition": "GOA",
+    "Address": "1800 Block Of Market St",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913249,
+    "OriginalCrimeTypeName": "Homeless Complaint",
+    "CallDateTime": "2016-03-31T19:37:00",
+    "Disposition": "ADV",
+    "Address": "0 Block Of Elgin Pk",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913265,
+    "OriginalCrimeTypeName": "Homeless Complaint",
+    "CallDateTime": "2016-03-31T19:40:00",
+    "Disposition": "HAN",
+    "Address": "Vine Tr/pine St",
+    "City": "San Francisco",
+    "AddressType": "Intersection"
+  },
+  {
+    "CrimeId": 160913266,
+    "OriginalCrimeTypeName": "Encampment",
+    "CallDateTime": "2016-03-31T19:41:00",
+    "Disposition": "HAN",
+    "Address": "1600 Block Of 15th St",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913285,
+    "OriginalCrimeTypeName": "Arrest Made",
+    "CallDateTime": "2016-03-31T19:49:00",
+    "Disposition": "ARR",
+    "Address": "Jones St/golden Gate Av",
+    "City": "San Francisco",
+    "AddressType": "Intersection"
+  },
+  {
+    "CrimeId": 160913298,
+    "OriginalCrimeTypeName": "Tent",
+    "CallDateTime": "2016-03-31T19:54:00",
+    "Disposition": "ADV",
+    "Address": "100 Block Of South Van Ness Av",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913309,
+    "OriginalCrimeTypeName": "Intoxicated Person",
+    "CallDateTime": "2016-03-31T19:57:00",
+    "Disposition": "HAN",
+    "Address": "300 Block Of Ofarrell St",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913310,
+    "OriginalCrimeTypeName": "Guitar",
+    "CallDateTime": "2016-03-31T19:55:00",
+    "Disposition": "GOA",
+    "Address": "500 Block Of Valencia St",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913367,
+    "OriginalCrimeTypeName": "H&r Veh Accident",
+    "CallDateTime": "2016-03-31T20:15:00",
+    "Disposition": "REP",
+    "Address": "Larkin St/hayes St",
+    "City": "San Francisco",
+    "AddressType": "Intersection"
+  },
+  {
+    "CrimeId": 160913375,
+    "OriginalCrimeTypeName": "Burglary",
+    "CallDateTime": "2016-03-31T20:18:00",
+    "Disposition": "HAN",
+    "Address": "600 Block Of Faxon Av",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913415,
+    "OriginalCrimeTypeName": "Report",
+    "CallDateTime": "2016-03-31T20:35:00",
+    "Disposition": "UTL",
+    "Address": "300 Block Of Potrero Av",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913428,
+    "OriginalCrimeTypeName": "Music",
+    "CallDateTime": "2016-03-31T20:44:00",
+    "Disposition": "UTL",
+    "Address": "500 Block Of Grove St",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913451,
+    "OriginalCrimeTypeName": "Person Dumping",
+    "CallDateTime": "2016-03-31T20:51:00",
+    "Disposition": "GOA",
+    "Address": "Natoma St/10th St",
+    "City": "San Francisco",
+    "AddressType": "Intersection"
+  },
+  {
+    "CrimeId": 160913455,
+    "OriginalCrimeTypeName": "Vandalism",
+    "CallDateTime": "2016-03-31T20:53:00",
+    "Disposition": "ND",
+    "Address": "1600 Block Of Sunnydale Av",
+    "City": "San Francisco",
+    "AddressType": "Premise Address"
+  },
+  {
+    "CrimeId": 160913472,
+    "OriginalCrimeTypeName": "Petty Theft",
+    "CallDateTime": "2016-03-31T20:57:00",
+    "Disposition": "GOA",
+    "Address": "Sutter St/montgomery St",
+    "City": "San Francisco",
+    "AddressType": "Intersection"
+  },
+  {
+    "CrimeId": 160913501,
+    "OriginalCrimeTypeName": "415",
+    "CallDateTime": "2016-03-31T21:07:00",
+    "Disposition": "ADV",
+    "Address": "600 Block Of California St",
+    "City": "San Francisco",
+    "AddressType": "Common Location"
+  },
+  {
+    "CrimeId": 160913509,
+    "OriginalCrimeTypeName": "415",
+    "CallDateTime": "2016-03-31T21:10:00",
+    "Disposition": "GOA",
+    "Address": "500 Blk Raymond Av",
+    "City": "San Francisco",
+    "AddressType": "Geo-Override"
+  }
+]
